@@ -1,0 +1,2 @@
+const F=['M-9 8Q0 18 9 8','M-8 11H8','M-9 6Q0 20 9 6Z','M-7 12Q0 5 7 12']
+export const Avatar=({p,s=64}:{p:{hue:number;face:number;hat:string};s?:number})=><svg viewBox="-30 -34 60 64" width={s} height={s} aria-hidden="true"><circle r="26" fill={`hsl(${p.hue} 85% 62%)`} stroke="#0d0b1f" strokeWidth="3"/><circle cx="-9" cy="-5" r="3.5" fill="#0d0b1f"/><circle cx="9" cy="-5" r="3.5" fill="#0d0b1f"/><path d={F[p.face%4]} fill="none" stroke="#0d0b1f" strokeWidth="3" strokeLinecap="round"/>{p.hat&&<text y="-22" textAnchor="middle" fontSize="20">{p.hat}</text>}</svg>
